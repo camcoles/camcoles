@@ -1,4 +1,4 @@
-<h2>👋 I'm Cameron.</h2>
+<h2>I'm Cameron</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=camcoles&langs_count=3&theme=github_dark&hide_border=true">
@@ -7,15 +7,10 @@
 <div align="center">
   <p>
     <br/>
-    <a>💼 I’m currently working at Aarsleff Ground Engineering as a Developer.</a>
+    <a>Lead React Native Developer at <a href="https://www.stewardship.org.uk">Stewardship</a>✝</a>
     <br/>
     <br/>
-    <a>🔭 I work mainly with Typescript React, using Next.js for web, and React Native for mobile development.</a>
+    <a>I work with Typescript/React/Go and many more in in my own time</a>
     <br/>
-    <br/>
-    <a>🌱 I’m currently learning more on product deployment/lifecycles.</a>
-    <br/>
-    <br/>
-    <a>💡 I am looking to explore functional programming languages, such as OCaml!</a>
   </p>
 </div>
