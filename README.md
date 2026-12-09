@@ -1,5 +1,4 @@
 <h2>Cameron Coles</h2>
-
 <div>
   <p>
     <br/>
