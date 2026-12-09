@@ -1,7 +1,6 @@
 <h2>Cameron Coles</h2>
 <div>
   <p>
-    <br/>
     <a>Lead React Native Developer at <a href="https://www.stewardship.org.uk">Stewardship</a> ✝</a>
     <br/>
     <br/>
