@@ -1,7 +1,8 @@
-<h2>I'm Cameron</h2>
+<h2>Cameron Coles</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=camcoles&langs_count=3&theme=github_dark&hide_border=true">
+  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=camcoles)](https://github.com/stats-organization/github-stats-extended)
 </div>
 
 <div align="center">
