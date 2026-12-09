@@ -1,8 +1,6 @@
 <h2>Cameron Coles</h2>
 
-<div align="center">
-  [![GitHub stats](https://github-stats-extended.vercel.app/api?username=camcoles)](https://github.com/stats-organization/github-stats-extended)
-</div>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=camcoles&layout=compact&langs_count=5&hide_values=true&theme=rose_pine)](https://github-stats-extended.vercel.app/api/top-langs?username=camcoles&layout=compact&langs_count=5&hide_values=true&theme=rose_pine)
 
 <div align="center">
   <p>
